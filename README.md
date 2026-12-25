@@ -64,5 +64,157 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Payzum is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://payzum.com
+Payzum is a non-custodial, crypto-only payment gateway REST API for merchants. Payments are accepted in stablecoins such as USDC and USDT alongside Bitcoin, Ethereum and other supported assets across chains including Base, Polygon, Arbitrum, Optimism, BNB and Avalanche, with funds settling directly to the merchant's own wallet rather than being pooled with the provider. The platform exposes hosted checkout, an embeddable widget, payment links, invoices, signed IPN webhooks, UTXO and EVM mass payouts, accounting export and an x402 pay-per-call endpoint for AI agents. Authentication is by x-api-key over HTTPS.
+
+**Areas:** Payments · Cryptocurrency · Payment Gateway · Stablecoins · Checkout · Webhooks · Payouts · x402
+
+## Payzum on APIs.io
+
+Everything profiled for Payzum is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/payzum-com/](https://apis.io/providers/payzum-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Payzum Buyer API](https://apis.io/apis/payzum-com/payzum-com-buyer-api/) — Buyer-facing polling. The invoice id is the bearer token.
+- [Payzum Export API](https://apis.io/apis/payzum-com/payzum-com-export-api/) — Accounting export + frozen monthly reports. Dual auth.
+- [Payzum Mass Payout Evm API](https://apis.io/apis/payzum-com/payzum-com-mass-payout-evm-api/) — EVM mass payouts. Auth `x-api-key`.
+- [Payzum Mass Payout Utxo API](https://apis.io/apis/payzum-com/payzum-com-mass-payout-utxo-api/) — UTXO mass payouts (BTC/LTC/DOGE). Auth `x-api-key`.
+- [Payzum Nc Payout API](https://apis.io/apis/payzum-com/payzum-com-nc-payout-api/) — Non-custodial EVM payouts (EIP-712 signed). Auth `x-api-key`.
+- [Payzum Operator API](https://apis.io/apis/payzum-com/payzum-com-operator-api/) — Operator-only (X-Operator-Key). Internal ops tooling.
+- [Payzum Payments API](https://apis.io/apis/payzum-com/payzum-com-payments-api/) — NowPayments-compatible invoice API. Auth `x-api-key`.
+- [Payzum Public API](https://apis.io/apis/payzum-com/payzum-com-public-api/) — No authentication.
+- [Payzum X402 API](https://apis.io/apis/payzum-com/payzum-com-x402-api/) — Agent-facing x402 discovery.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Payzum Agentic Access](https://apis.io/agentic-access/payzum-com/payzum-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EcdsaSig](https://apis.io/schemas/payzum-com/payzum-com-ecdsa-sig/)
+- [EvmBatch](https://apis.io/schemas/payzum-com/payzum-com-evm-batch/)
+- [EvmOrder](https://apis.io/schemas/payzum-com/payzum-com-evm-order/)
+- [EvmTxRequest](https://apis.io/schemas/payzum-com/payzum-com-evm-tx-request/)
+- [NpPayment](https://apis.io/schemas/payzum-com/payzum-com-np-payment/)
+- [UtxoOrder](https://apis.io/schemas/payzum-com/payzum-com-utxo-order/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Payzum Com Context](https://apis.io/jsonld/payzum-com/payzum-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Payzum Openapi Overlay](https://apis.io/overlays/payzum-com/payzum-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Payzum API Rules](https://apis.io/rules/payzum-com/payzum-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Payzum Authentication](https://apis.io/security/payzum-com/payzum-com-authentication/)
+- [Payzum Domain Security](https://apis.io/security/payzum-com/payzum-com-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Payzum Rate Limits](https://apis.io/rate-limits/payzum-com/payzum-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://payzum.com)
+- [Documentation](https://merchant.payzum.com/docs)
+- [Getting started](https://merchant.payzum.com/docs/getting-started/quick-start)
+- [API reference](https://merchant.payzum.com/docs/accept-payments/api-reference)
+- [Pricing](https://payzum.com/pricing/)
+- [Sign up](https://merchant.payzum.com/sign-up)
+- [Blog](https://payzum.com/blog/)
+- [Terms of service](https://payzum.com/terms)
+- [Privacy policy](https://payzum.com/privacy)
+- [GitHub](https://github.com/payzum-dev)
+
+## API Evangelist rating
+
+**Kin Score 59.7** — strong · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 65.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.1 |
+| Developer ergonomics | 62.1 |
+| Access clarity | 36.2 |
+
+**Agent readiness 46.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 22.2** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/payzum-com/](https://apis.io/providers/payzum-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Payzum: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/payzum-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
